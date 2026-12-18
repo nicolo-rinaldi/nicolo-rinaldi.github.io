@@ -1,4 +1,14 @@
 # Open source contributions. Newest first.
+- title: "Lucene Linguistics example: updated documentation"
+  project: Vespa
+  date: 2026-11-03
+  url: https://github.com/vespa-engine/sample-apps/pull/2025
+  description: >-
+    Brought the Lucene Linguistics sample app documentation up to date: a new log
+    entry to check that the module is loaded, and a query tracing command that
+    shows Lucene Linguistics at work, the default language and the query after
+    stemming.
+
 - title: "Document Enrichment with LLMs"
   project: Apache Solr
   date: 2026-08-04
@@ -11,3 +21,25 @@
     field. Structured output makes the response match the field type (string,
     text, numeric, boolean or date, single or multivalued), so documents can be
     enriched with categories, tags and other metadata at index time.
+
+- title: "Text-to-vector module refactoring"
+  project: Apache Solr
+  date: 2026-05-11
+  url: https://github.com/apache/solr/pull/4375
+  description: >-
+    Groundwork for Document Enrichment with LLMs: abstract classes for models and
+    model stores in the language-models module, so text-to-vector and LLM
+    enrichment share the same code instead of duplicating it. A follow-up PR
+    (<a href="https://github.com/apache/solr/pull/4419" target="_blank" rel="noopener">#4419</a>)
+    made the refactored classes and tests easier to read.
+
+- title: "LLM Search Quality Evaluation"
+  project: Sease
+  date: 2025-12-10
+  url: https://github.com/SeaseLtd/llm-search-quality-evaluation
+  description: >-
+    Open source toolkit to measure search quality in the era of LLMs and vector
+    search. I worked on the dataset generator that builds rated queries with an
+    LLM, the embedding model evaluator, the approximate search evaluator, and
+    Elasticsearch support next to Solr. It started inside
+    <a href="https://github.com/SeaseLtd/rated-ranking-evaluator" target="_blank" rel="noopener">Rated Ranking Evaluator</a>.
